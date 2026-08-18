@@ -1,3 +1,5 @@
+
+
 # 🌟 Meta Portfolio by [Chrian Kim]
 
 ## 📚 Overview
@@ -18,7 +20,7 @@ Problem-solving oriented, data-driven results and measurable improvements from d
 | Project  | Period | Role         | Stack         | Summary & Links                 |
 |----------|--------|--------------|---------------|---------------------------------|
 | ProjectA | 2022.01–2022.06 | Backend/Lead | Java, Spring    | [Details/Achievements](./docs/projectA.md) |
-| ProjectB | 2023.04–2023.09 | ML Engineer   | Python, Tensorflow | [Details/Achievements](./docs/projectB.md) |
+| ProjectB | 2023.04–2023.09 | ML Engineer   | Python, TensorFlow | [Details/Achievements](./docs/projectB.md) |
 | ProjectC | 2024.01–Present  | Data Engineer | Golang          | [Details/Achievements](./docs/projectC.md) |
 
 ---
